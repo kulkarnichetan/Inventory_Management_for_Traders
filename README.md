@@ -1,4 +1,4 @@
-# Inventory Management for Traders | TradeStock Manager 📈
+# Inventory Management for Traders | TradeStock Manager 
 
 > **A Java Desktop Trading & Inventory System built with Java 17, Swing GUI, JDBC, and SQLite.**  
 >
