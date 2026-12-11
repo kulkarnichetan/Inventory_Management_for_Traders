@@ -1,8 +1,7 @@
 # Inventory Management for Traders | TradeStock Manager 📈
 
 > **A Java Desktop Trading & Inventory System built with Java 17, Swing GUI, JDBC, and SQLite.**  
-> *A modernized rewrite of a C++ console system for local shop inventory automation and error-free stock trading.*
-
+>
 ---
 
 ## 📌 Project Overview & CV Highlights
